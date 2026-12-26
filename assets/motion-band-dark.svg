@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="168" viewBox="0 0 960 168">
+  <defs>
+    <style>
+      .wave-1 { animation: shiftL 14s ease-in-out infinite alternate; }
+      .wave-2 { animation: shiftR 19s ease-in-out infinite alternate; }
+      .lbl { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 10px; fill: #9a9aa6; letter-spacing: 1px; }
+      .lbl-hi { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 10px; fill: #f4f4f0; letter-spacing: 1px; }
+      @keyframes shiftL { from { transform: translateX(0); } to { transform: translateX(-50px); } }
+      @keyframes shiftR { from { transform: translateX(-35px); } to { transform: translateX(18px); } }
+    </style>
+    <clipPath id="bClip"><rect x="0.5" y="0.5" width="959" height="167" rx="2"/></clipPath>
+    <path id="pipePath" d="M 88 76 L 872 76"/>
+  </defs>
+
+  <g clip-path="url(#bClip)">
+    <rect width="960" height="168" fill="#050506"/>
+
+    <!-- Background parallax sine waves -->
+    <g fill="none" stroke="#f4f4f0">
+      <g class="wave-1" stroke-width="0.85" opacity="0.11">
+        <path d="M -80 62 C 120 18, 290 108, 480 56 C 670 6, 830 92, 1080 42"/>
+        <path d="M -80 96 C 120 50, 290 132, 480 86 C 670 40, 830 122, 1080 72"/>
+      </g>
+      <g class="wave-2" stroke-width="0.8" opacity="0.07">
+        <path d="M -80 78 C 140 120, 320 30, 520 76 C 720 122, 860 36, 1080 84"/>
+      </g>
+    </g>
+
+    <!-- Header micro-label -->
+    <text x="48" y="28" class="lbl" opacity="0.75">ARCHITECTURE · CAREER FLOW</text>
+    <text x="912" y="28" text-anchor="end" class="lbl" opacity="0.75">2021 — 2026</text>
+
+    <!-- Pipeline rail -->
+    <line x1="88" y1="76" x2="872" y2="76" stroke="#f4f4f0" stroke-opacity="0.22" stroke-width="1"/>
+
+    <!-- Traveling monochrome signal packets -->
+    <circle r="2.5" fill="#f4f4f0">
+      <animateMotion dur="5.5s" repeatCount="indefinite" begin="0s"><mpath href="#pipePath"/></animateMotion>
+      <animate attributeName="opacity" values="0;1;1;0" dur="5.5s" repeatCount="indefinite" begin="0s"/>
+    </circle>
+    <circle r="2.5" fill="#f4f4f0">
+      <animateMotion dur="5.5s" repeatCount="indefinite" begin="2.75s"><mpath href="#pipePath"/></animateMotion>
+      <animate attributeName="opacity" values="0;1;1;0" dur="5.5s" repeatCount="indefinite" begin="2.75s"/>
+    </circle>
+
+    <!-- 4 Architectural stage nodes -->
+    <!-- 01 -->
+    <g transform="translate(88, 76)">
+      <rect x="-18" y="-18" width="36" height="36" rx="2" fill="#0b0b0d" stroke="#f4f4f0" stroke-opacity="0.24" stroke-width="1"/>
+      <circle cx="0" cy="0" r="3" fill="#f4f4f0" opacity="0.6"/>
+      <text x="0" y="38" text-anchor="middle" class="lbl">NIT AGARTALA</text>
+      <text x="0" y="54" text-anchor="middle" class="lbl" opacity="0.6">2021</text>
+    </g>
+    <!-- 02 -->
+    <g transform="translate(350, 76)">
+      <rect x="-18" y="-18" width="36" height="36" rx="2" fill="#0b0b0d" stroke="#f4f4f0" stroke-opacity="0.28" stroke-width="1"/>
+      <circle cx="0" cy="0" r="3" fill="#f4f4f0" opacity="0.72"/>
+      <text x="0" y="38" text-anchor="middle" class="lbl">CRED</text>
+      <text x="0" y="54" text-anchor="middle" class="lbl" opacity="0.6">JAN 2025</text>
+    </g>
+    <!-- 03 -->
+    <g transform="translate(612, 76)">
+      <rect x="-18" y="-18" width="36" height="36" rx="2" fill="#0b0b0d" stroke="#f4f4f0" stroke-opacity="0.34" stroke-width="1"/>
+      <circle cx="0" cy="0" r="3" fill="#f4f4f0" opacity="0.85"/>
+      <text x="0" y="38" text-anchor="middle" class="lbl">VISA</text>
+      <text x="0" y="54" text-anchor="middle" class="lbl" opacity="0.6">JUN 2025</text>
+    </g>
+    <!-- 04 -->
+    <g transform="translate(872, 76)">
+      <rect x="-18" y="-18" width="36" height="36" rx="2" fill="#0b0b0d" stroke="#f4f4f0" stroke-opacity="0.75" stroke-width="1"/>
+      <circle cx="0" cy="0" r="3.5" fill="#f4f4f0"/>
+      <circle cx="0" cy="0" r="8" fill="none" stroke="#f4f4f0" stroke-opacity="0.35" stroke-width="1">
+        <animate attributeName="r" values="6;14;6" dur="3.2s" repeatCount="indefinite"/>
+        <animate attributeName="stroke-opacity" values="0.45;0;0.45" dur="3.2s" repeatCount="indefinite"/>
+      </circle>
+      <text x="0" y="38" text-anchor="middle" class="lbl-hi">AMAZON</text>
+      <text x="0" y="54" text-anchor="middle" class="lbl" opacity="0.75">JUL 2026</text>
+    </g>
+  </g>
+
+  <rect x="0.5" y="0.5" width="959" height="167" rx="2" fill="none" stroke="#f4f4f0" stroke-opacity="0.14" stroke-width="1"/>
+</svg>

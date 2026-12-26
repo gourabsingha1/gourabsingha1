@@ -1,103 +1,71 @@
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gourabsingha1/gourabsingha1/main/assets/hero.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/gourabsingha1/gourabsingha1/main/assets/hero-light.svg">
-    <img src="https://raw.githubusercontent.com/gourabsingha1/gourabsingha1/main/assets/hero-light.svg" width="100%" alt="Gourab Singha hero"/>
-  </picture>
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg">
+  <img src="./assets/banner-light.svg" width="100%" alt="Gourab Singha — Software Development Engineer">
+</picture>
+
+<br/>
 
 <p align="center">
-  <br/>
-  <a href="https://portfolio-one-kappa-34.vercel.app/" target="_blank" rel="noopener noreferrer"><strong>Portfolio</strong></a>
-  &nbsp;&nbsp;✦&nbsp;&nbsp;
-  <a href="https://drive.google.com/file/d/19Swe4AwPU7w7m1_vktRY_tho8P2VsaXI/view?usp=sharing" target="_blank" rel="noopener noreferrer"><strong>Resume</strong></a>
-  &nbsp;&nbsp;✦&nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/gourab-singha-6a0690245/" target="_blank" rel="noopener noreferrer"><strong>LinkedIn</strong></a>
-  &nbsp;&nbsp;✦&nbsp;&nbsp;
-  <a href="https://github.com/gourabsingha1" target="_blank" rel="noopener noreferrer"><strong>GitHub</strong></a>
-  &nbsp;&nbsp;✦&nbsp;&nbsp;
-  <a href="mailto:gaurabsingha16@gmail.com" target="_blank" rel="noopener noreferrer"><strong>Email</strong></a>
-  <br/>
-  <br/>
+  <a href="https://portfolio-one-kappa-34.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/buttons/portfolio-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/buttons/portfolio-light.svg"><img src="./assets/buttons/portfolio-light.svg" alt="Portfolio"></picture></a>
+  &nbsp;
+  <a href="https://drive.google.com/file/d/19Swe4AwPU7w7m1_vktRY_tho8P2VsaXI/view?usp=sharing"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/buttons/resume-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/buttons/resume-light.svg"><img src="./assets/buttons/resume-light.svg" alt="Resume"></picture></a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/gourab-singha-6a0690245/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/buttons/linkedin-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/buttons/linkedin-light.svg"><img src="./assets/buttons/linkedin-light.svg" alt="LinkedIn"></picture></a>
+  &nbsp;
+  <a href="mailto:gaurabsingha16@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/buttons/email-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/buttons/email-light.svg"><img src="./assets/buttons/email-light.svg" alt="Email"></picture></a>
 </p>
 
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gourabsingha1/gourabsingha1/main/assets/motion-abstract.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/gourabsingha1/gourabsingha1/main/assets/motion-abstract-light.svg">
-    <img src="https://raw.githubusercontent.com/gourabsingha1/gourabsingha1/main/assets/motion-abstract-light.svg" width="100%" alt="System Motion Graphic"/>
-  </picture>
-  <br/><br/>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gourabsingha1/gourabsingha1/main/assets/card-about.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/gourabsingha1/gourabsingha1/main/assets/card-about-light.svg">
-    <img src="https://raw.githubusercontent.com/gourabsingha1/gourabsingha1/main/assets/card-about-light.svg" width="100%" alt="About section"/>
-  </picture>
-  <br/><br/>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gourabsingha1/gourabsingha1/main/assets/card-experience.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/gourabsingha1/gourabsingha1/main/assets/card-experience-light.svg">
-    <img src="https://raw.githubusercontent.com/gourabsingha1/gourabsingha1/main/assets/card-experience-light.svg" width="100%" alt="Experience section"/>
-  </picture>
-  <br/><br/>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gourabsingha1/gourabsingha1/main/assets/section-stack.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/gourabsingha1/gourabsingha1/main/assets/section-stack-light.svg">
-    <img src="https://raw.githubusercontent.com/gourabsingha1/gourabsingha1/main/assets/section-stack-light.svg" width="100%" alt="Stack section"/>
-  </picture>
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/motion-band-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/motion-band-light.svg">
+  <img src="./assets/motion-band-light.svg" width="100%" alt="Career arc from NIT Agartala to CRED, Visa, and Amazon">
+</picture>
 
-<table align="center" border="0" cellpadding="8" cellspacing="0" style="border:none;">
-<tr>
-<td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" width="48" height="48" alt="Java"/></td>
-<td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original.svg" width="48" height="48" alt="Spring Boot"/></td>
-<td align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/apachekafka/ffffff"><img src="https://cdn.simpleicons.org/apachekafka/000000" width="48" height="48" alt="Kafka"/></picture></td>
-<td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" width="48" height="48" alt="Docker"/></td>
-<td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kubernetes/kubernetes-plain.svg" width="48" height="48" alt="Kubernetes"/></td>
-<td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" width="48" height="48" alt="AWS"/></td>
-</tr>
-<tr>
-<td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="48" height="48" alt="React"/></td>
-<td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" width="48" height="48" alt="TypeScript"/></td>
-<td align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-plain-wordmark.svg"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg" width="48" height="48" alt="Next.js"/></picture></td>
-<td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" width="48" height="48" alt="MySQL"/></td>
-<td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" width="48" height="48" alt="PostgreSQL"/></td>
-<td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg" width="48" height="48" alt="MongoDB"/></td>
-</tr>
-<tr>
-<td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="48" height="48" alt="Python"/></td>
-<td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" width="48" height="48" alt="Node.js"/></td>
-<td colspan="4"></td>
-</tr>
-</table>
+<br/><br/>
 
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gourabsingha1/gourabsingha1/main/assets/section-cp.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/gourabsingha1/gourabsingha1/main/assets/section-cp-light.svg">
-    <img src="https://raw.githubusercontent.com/gourabsingha1/gourabsingha1/main/assets/section-cp-light.svg" width="100%" alt="CP section"/>
-  </picture>
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/experience-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/experience-light.svg">
+  <img src="./assets/experience-light.svg" width="100%" alt="Experience: Amazon, Visa, CRED">
+</picture>
 
-<table align="center" border="0" cellpadding="12" cellspacing="0" style="border:none;">
-<tr>
-<td align="center"><a href="https://leetcode.com/gourabsingha1/" target="_blank" rel="noopener noreferrer"><img src="https://cdn.simpleicons.org/leetcode/FFA116" width="48" height="48" alt="LeetCode"/></a></td>
-<td align="center"><a href="https://codeforces.com/profile/gourabsingha1" target="_blank" rel="noopener noreferrer"><img src="https://cdn.simpleicons.org/codeforces/1F8ACB" width="48" height="48" alt="Codeforces"/></a></td>
-<td align="center"><a href="https://www.codechef.com/users/gourabsingha2" target="_blank" rel="noopener noreferrer"><img src="https://cdn.simpleicons.org/codechef/5B4638" width="48" height="48" alt="CodeChef"/></a></td>
-</tr>
-</table>
+<br/><br/>
 
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gourabsingha1/gourabsingha1/main/assets/card-cp-text.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/gourabsingha1/gourabsingha1/main/assets/card-cp-text-light.svg">
-    <img src="https://raw.githubusercontent.com/gourabsingha1/gourabsingha1/main/assets/card-cp-text-light.svg" width="100%" alt="Open source contributions"/>
-  </picture>
-  <br/><br/>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gourabsingha1/gourabsingha1/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/gourabsingha1/gourabsingha1/output/github-contribution-grid-snake.svg">
-    <img src="https://raw.githubusercontent.com/gourabsingha1/gourabsingha1/output/github-contribution-grid-snake.svg" alt="Contribution snake" width="100%">
-  </picture>
-  <br/>
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg">
+  <img src="./assets/stack-light.svg" width="100%" alt="Stack: Languages, Backend and Data, Frontend, Infrastructure">
+</picture>
+
+<br/><br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/cp-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/cp-light.svg">
+  <img src="./assets/cp-light.svg" width="100%" alt="Competitive Programming: LeetCode Guardian 2,000+, Codeforces Expert, CodeChef 5-Star">
+</picture>
+
+<p align="center">
+  <a href="https://leetcode.com/gourabsingha1/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/buttons/leetcode-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/buttons/leetcode-light.svg"><img src="./assets/buttons/leetcode-light.svg" alt="LeetCode"></picture></a>
+  &nbsp;
+  <a href="https://codeforces.com/profile/gourabsingha1"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/buttons/codeforces-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/buttons/codeforces-light.svg"><img src="./assets/buttons/codeforces-light.svg" alt="Codeforces"></picture></a>
+  &nbsp;
+  <a href="https://www.codechef.com/users/gourabsingha2"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/buttons/codechef-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/buttons/codechef-light.svg"><img src="./assets/buttons/codechef-light.svg" alt="CodeChef"></picture></a>
+  &nbsp;
+  <a href="https://github.com/OneBusAway/onebusaway-android"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/buttons/onebusaway-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/buttons/onebusaway-light.svg"><img src="./assets/buttons/onebusaway-light.svg" alt="OneBusAway-Android"></picture></a>
+  &nbsp;
+  <a href="https://github.com/ankidroid/Anki-Android"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/buttons/anki-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/buttons/anki-light.svg"><img src="./assets/buttons/anki-light.svg" alt="Anki-Android"></picture></a>
+  &nbsp;
+  <a href="https://github.com/gourabsingha1/Find-It"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/buttons/findit-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/buttons/findit-light.svg"><img src="./assets/buttons/findit-light.svg" alt="Find-It"></picture></a>
+  &nbsp;
+  <a href="https://github.com/gourabsingha1/MERN-E-Commerce-Backend"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/buttons/mern-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/buttons/mern-light.svg"><img src="./assets/buttons/mern-light.svg" alt="MERN Backend"></picture></a>
+</p>
+
+<br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gourabsingha1/gourabsingha1/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/gourabsingha1/gourabsingha1/output/github-contribution-grid-snake.svg">
+  <img src="https://raw.githubusercontent.com/gourabsingha1/gourabsingha1/output/github-contribution-grid-snake.svg" alt="GitHub contribution grid" width="100%">
+</picture>

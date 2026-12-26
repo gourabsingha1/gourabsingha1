@@ -1,0 +1,163 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="468" viewBox="0 0 960 468">
+  <defs>
+    <style>
+      .row-in {
+        opacity: 0;
+        animation: rise 0.85s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+      }
+      .d-head { animation-delay: 0.04s; }
+      .d-1 { animation-delay: 0.12s; }
+      .d-2 { animation-delay: 0.28s; }
+      .d-3 { animation-delay: 0.44s; }
+
+      .rule-draw {
+        stroke-dasharray: 848;
+        stroke-dashoffset: 848;
+        animation: draw 0.95s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+      }
+      .rd-0 { animation-delay: 0.08s; }
+      .rd-1 { animation-delay: 0.24s; }
+      .rd-2 { animation-delay: 0.40s; }
+
+      .kicker {
+        font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+        font-size: 11px;
+        font-weight: 500;
+        letter-spacing: 2.4px;
+        fill: #9a9aa6;
+      }
+      .index-num {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+        font-size: 11px;
+        fill: #5e5e68;
+      }
+      .company {
+        font-family: 'Archivo', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+        font-size: 21px;
+        font-weight: 700;
+        fill: #f4f4f0;
+        letter-spacing: -0.4px;
+      }
+      .role {
+        font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+        font-size: 12.5px;
+        font-weight: 500;
+        fill: #9a9aa6;
+      }
+      .dates {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+        font-size: 11.5px;
+        fill: #9a9aa6;
+      }
+      .bullet {
+        font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+        font-size: 13px;
+        font-weight: 400;
+        fill: #c8c8d0;
+      }
+      .tag {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+        font-size: 10px;
+        fill: #9a9aa6;
+        letter-spacing: 0.8px;
+      }
+      @keyframes rise {
+        from { opacity: 0; transform: translateY(14px); }
+        to   { opacity: 1; transform: translateY(0); }
+      }
+      @keyframes draw {
+        to { stroke-dashoffset: 0; }
+      }
+    </style>
+
+    <linearGradient id="axisSheen" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f4f4f0" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#f4f4f0" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#f4f4f0" stop-opacity="0"/>
+    </linearGradient>
+
+    <pattern id="expGrid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#f4f4f0" stroke-opacity="0.022" stroke-width="1"/>
+    </pattern>
+
+    <clipPath id="expClip">
+      <rect x="0.5" y="0.5" width="959" height="467" rx="2"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#expClip)">
+    <rect width="960" height="468" fill="#0b0b0d"/>
+    <rect width="960" height="468" fill="url(#expGrid)"/>
+
+    <!-- Header -->
+    <g class="row-in d-head">
+      <text x="44" y="42" class="kicker">EXPERIENCE</text>
+      <text x="916" y="42" text-anchor="end" class="index-num">03 ROLES  ·  BANGALORE</text>
+    </g>
+    <line x1="44" y1="58" x2="916" y2="58" class="rule-draw rd-0" stroke="#f4f4f0" stroke-opacity="0.16" stroke-width="1"/>
+
+    <!-- Vertical hairline axis + animated sheen -->
+    <line x1="56" y1="90" x2="56" y2="414" stroke="#f4f4f0" stroke-opacity="0.12" stroke-width="1"/>
+    <rect x="55" y="90" width="2" height="84" fill="url(#axisSheen)">
+      <animate attributeName="y" values="64;390;64" dur="7.5s" repeatCount="indefinite"
+               calcMode="spline" keySplines="0.22 1 0.36 1; 0.22 1 0.36 1"/>
+    </rect>
+
+    <!-- 01 · AMAZON -->
+    <g transform="translate(56, 98)">
+      <g class="row-in d-1">
+        <circle cx="0" cy="-6" r="4" fill="#f4f4f0"/>
+        <circle cx="0" cy="-6" r="9" fill="none" stroke="#f4f4f0" stroke-opacity="0.32" stroke-width="1">
+          <animate attributeName="r" values="5;13;5" dur="3.2s" repeatCount="indefinite"/>
+          <animate attributeName="stroke-opacity" values="0.45;0;0.45" dur="3.2s" repeatCount="indefinite"/>
+        </circle>
+
+        <text x="28" y="0" class="company">Amazon</text>
+        <text x="118" y="-1" class="role">Software Development Engineer</text>
+        <rect x="330" y="-14" width="60" height="17" rx="2" fill="none" stroke="#f4f4f0" stroke-opacity="0.22" stroke-width="1"/>
+        <text x="360" y="-2" text-anchor="middle" class="tag">ACTIVE</text>
+        <text x="860" y="-1" text-anchor="end" class="dates">JUL 2026 – PRESENT</text>
+
+        <text x="28" y="28" class="bullet">–  Real-time alert ingestion &amp; signal processing for network outages and major incidents (LEO team)</text>
+        <text x="28" y="50" class="bullet">–  Automated workflow approvals, incident signal analysis &amp; operational dashboarding</text>
+        <text x="28" y="72" class="bullet">–  Multi-channel customer notification engines across email and mobile</text>
+      </g>
+    </g>
+
+    <line x1="84" y1="196" x2="916" y2="196" class="rule-draw rd-1" stroke="#f4f4f0" stroke-opacity="0.09" stroke-width="1"/>
+
+    <!-- 02 · VISA -->
+    <g transform="translate(56, 232)">
+      <g class="row-in d-2">
+        <circle cx="0" cy="-6" r="4" fill="#0b0b0d" stroke="#f4f4f0" stroke-width="1.2"/>
+
+        <text x="28" y="0" class="company">Visa</text>
+        <text x="84" y="-1" class="role">Software Engineer</text>
+        <text x="860" y="-1" text-anchor="end" class="dates">JUN 2025 – JUL 2026</text>
+
+        <text x="28" y="28" class="bullet">–  Kafka-driven onboarding microservices in Java &amp; Spring Boot; reverse-engineered 15K+ lines of SQL</text>
+        <text x="28" y="50" class="bullet">–  Zero-downtime dual-write migration framework for database schema evolution</text>
+        <text x="28" y="72" class="bullet">–  Auth Relay microservice with SDS encryption &amp; automated test suite (~100 integration tests)</text>
+      </g>
+    </g>
+
+    <line x1="84" y1="330" x2="916" y2="330" class="rule-draw rd-2" stroke="#f4f4f0" stroke-opacity="0.09" stroke-width="1"/>
+
+    <!-- 03 · CRED -->
+    <g transform="translate(56, 366)">
+      <g class="row-in d-3">
+        <circle cx="0" cy="-6" r="4" fill="#0b0b0d" stroke="#f4f4f0" stroke-width="1.2"/>
+
+        <text x="28" y="0" class="company">CRED</text>
+        <text x="96" y="-1" class="role">Backend Engineer Intern</text>
+        <text x="860" y="-1" text-anchor="end" class="dates">JAN 2025 – JUN 2025</text>
+
+        <text x="28" y="28" class="bullet">–  Centralized metric publishing library cutting instrumentation effort by 87.5% across backend teams</text>
+        <text x="28" y="50" class="bullet">–  Core loan engine runtime validations eliminating 2,000+ bad transitions per month</text>
+        <text x="28" y="72" class="bullet">–  Python recalculation pipelines (10K+ users) &amp; AML-compliant payment flows across UPI &amp; cards</text>
+      </g>
+    </g>
+  </g>
+
+  <rect x="0.5" y="0.5" width="959" height="467" rx="2" fill="none" stroke="#f4f4f0" stroke-opacity="0.14" stroke-width="1"/>
+</svg>

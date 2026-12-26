@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="296" viewBox="0 0 960 296">
+  <defs>
+    <style>
+      .ease-in { opacity: 0; animation: rise 0.95s cubic-bezier(0.22, 1, 0.36, 1) forwards; }
+      .d0 { animation-delay: 0.06s; }
+      .d1 { animation-delay: 0.24s; }
+      .d2 { animation-delay: 0.38s; }
+      .title-clip { opacity: 0; animation: clipUp 1.05s cubic-bezier(0.22, 1, 0.36, 1) 0.14s forwards; }
+      .rule-draw { stroke-dasharray: 864; stroke-dashoffset: 864; animation: draw 1.15s cubic-bezier(0.22, 1, 0.36, 1) 0.28s forwards; }
+      .sweep { animation: sweepX 7s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+      .dial-spin { transform-origin: 0px 0px; animation: rot 48s linear infinite; }
+      .arc-drift { animation: drift 18s ease-in-out infinite alternate; }
+      @keyframes rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: translateY(0); } }
+      @keyframes clipUp { from { opacity: 0; transform: translateY(44px); } to { opacity: 1; transform: translateY(0); } }
+      @keyframes draw { to { stroke-dashoffset: 0; } }
+      @keyframes sweepX { 0% { transform: translateX(-200px); opacity: 0; } 20% { opacity: 0.85; } 75% { opacity: 0.7; } 100% { transform: translateX(920px); opacity: 0; } }
+      @keyframes rot { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+      @keyframes drift { from { transform: translate(0,0); } to { transform: translate(-12px,-6px); } }
+    </style>
+    <clipPath id="frameL"><rect x="0.5" y="0.5" width="959" height="295" rx="2"/></clipPath>
+    <clipPath id="titleMaskL"><rect x="40" y="78" width="600" height="84"/></clipPath>
+    <linearGradient id="sweepAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0969da" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#0969da" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#0969da" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="dotGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="0.8" fill="#1f2328" fill-opacity="0.09"/>
+    </pattern>
+  </defs>
+
+  <g clip-path="url(#frameL)">
+    <!-- Crisp Swiss alabaster paper base -->
+    <rect width="960" height="296" fill="#ffffff"/>
+    <rect width="960" height="296" fill="url(#dotGrid)"/>
+
+    <!-- Subtle architectural sweeping arcs on right -->
+    <g class="arc-drift" fill="none" stroke="#1f2328">
+      <circle cx="776" cy="130" r="145" stroke-opacity="0.06" stroke-width="1"/>
+      <circle cx="776" cy="130" r="198" stroke-opacity="0.04" stroke-width="1"/>
+    </g>
+
+    <!-- Precision drafting compass dial on right -->
+    <g transform="translate(776, 130)">
+      <line x1="-112" y1="0" x2="112" y2="0" stroke="#1f2328" stroke-opacity="0.10" stroke-width="0.9"/>
+      <line x1="0" y1="-112" x2="0" y2="112" stroke="#1f2328" stroke-opacity="0.10" stroke-width="0.9"/>
+
+      <!-- Outer rotating tick ring -->
+      <g class="dial-spin">
+        <circle cx="0" cy="0" r="88" fill="none" stroke="#1f2328" stroke-opacity="0.18" stroke-width="1"/>
+        <circle cx="0" cy="0" r="80" fill="none" stroke="#1f2328" stroke-opacity="0.28" stroke-width="3" stroke-dasharray="1 11.56"/>
+        <line x1="0" y1="-88" x2="0" y2="-70" stroke="#0969da" stroke-width="2"/>
+        <circle cx="88" cy="0" r="2.5" fill="#1f2328"/>
+      </g>
+
+      <!-- Inner architectural rings -->
+      <circle cx="0" cy="0" r="52" fill="#ffffff" fill-opacity="0.7" stroke="#1f2328" stroke-opacity="0.16" stroke-width="1"/>
+      <circle cx="0" cy="0" r="24" fill="none" stroke="#1f2328" stroke-opacity="0.22" stroke-width="1"/>
+      <circle cx="0" cy="0" r="4" fill="#0969da"/>
+      <circle cx="0" cy="0" r="10" fill="none" stroke="#0969da" stroke-opacity="0.35" stroke-width="1">
+        <animate attributeName="r" values="6;18;6" dur="3.8s" repeatCount="indefinite"/>
+        <animate attributeName="stroke-opacity" values="0.5;0;0.5" dur="3.8s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+
+    <!-- Kicker with small vermilion square index -->
+    <g class="ease-in d0">
+      <rect x="48" y="55" width="6" height="6" fill="#0969da"/>
+      <text x="64" y="62" font-family="'Inter', -apple-system, sans-serif" font-size="11" font-weight="600" letter-spacing="2.4" fill="#59636e">SOFTWARE DEVELOPMENT ENGINEER</text>
+    </g>
+
+    <!-- Display name -->
+    <g clip-path="url(#titleMaskL)">
+      <text x="46" y="142" class="title-clip" font-family="'Archivo', -apple-system, BlinkMacSystemFont, sans-serif" font-size="60" font-weight="700" letter-spacing="-0.8" fill="#1f2328">Gourab Singha</text>
+    </g>
+
+    <!-- Subline -->
+    <g class="ease-in d1">
+      <text x="48" y="182" font-family="'Inter', -apple-system, sans-serif" font-size="15" font-weight="400" fill="#59636e">Backend systems, event pipelines &amp; internal tooling.</text>
+    </g>
+
+    <!-- Hairline rule + vermilion traveling sheen -->
+    <line x1="48" y1="224" x2="912" y2="224" class="rule-draw" stroke="#1f2328" stroke-opacity="0.16" stroke-width="1"/>
+    <rect x="48" y="223.2" width="160" height="1.6" fill="url(#sweepAccent)" class="sweep"/>
+
+    <!-- Metadata -->
+    <g class="ease-in d2">
+      <text x="48" y="256" font-family="'Inter', -apple-system, sans-serif" font-size="12" font-weight="500" fill="#1f2328">Amazon  ·  Ex-Visa, CRED  ·  NIT Agartala '25</text>
+      <text x="912" y="256" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#59636e">BLR · 12.97°N 77.59°E</text>
+    </g>
+  </g>
+  <rect x="0.5" y="0.5" width="959" height="295" rx="2" fill="none" stroke="#1f2328" stroke-opacity="0.14" stroke-width="1"/>
+</svg>

@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="168" viewBox="0 0 960 168">
+  <defs>
+    <style>
+      .wave-1 { animation: shiftL 15s ease-in-out infinite alternate; }
+      .wave-2 { animation: shiftR 21s ease-in-out infinite alternate; }
+      .lbl { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 10px; fill: #59636e; letter-spacing: 1px; }
+      .lbl-hi { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 10px; fill: #1f2328; font-weight: 700; letter-spacing: 1px; }
+      @keyframes shiftL { from { transform: translateX(0); } to { transform: translateX(-44px); } }
+      @keyframes shiftR { from { transform: translateX(-30px); } to { transform: translateX(18px); } }
+    </style>
+    <clipPath id="bClipL"><rect x="0.5" y="0.5" width="959" height="167" rx="2"/></clipPath>
+    <path id="swissRail" d="M 88 86 L 872 86"/>
+  </defs>
+
+  <g clip-path="url(#bClipL)">
+    <rect width="960" height="168" fill="#f6f8fa"/>
+
+    <!-- Minimal drafting curves behind ruler -->
+    <g fill="none" stroke="#1f2328">
+      <g class="wave-1" stroke-opacity="0.08" stroke-width="1">
+        <path d="M -80 58 C 140 18, 320 112, 520 62 C 720 12, 860 98, 1080 50"/>
+      </g>
+      <g class="wave-2" stroke-opacity="0.06" stroke-width="1">
+        <path d="M -80 108 C 140 60, 320 132, 520 84 C 720 36, 860 118, 1080 72"/>
+      </g>
+    </g>
+
+    <text x="48" y="28" class="lbl">INDEX · CAREER TIMELINE</text>
+    <text x="912" y="28" text-anchor="end" class="lbl">2021 — 2026</text>
+
+    <!-- Main Swiss timeline rail + precision ticks -->
+    <line x1="88" y1="86" x2="872" y2="86" stroke="#1f2328" stroke-opacity="0.22" stroke-width="1"/>
+    <line x1="88" y1="80" x2="872" y2="80" stroke="#1f2328" stroke-opacity="0.14" stroke-width="6" stroke-dasharray="1 23"/>
+
+    <!-- Traveling vermilion index indicator -->
+    <circle r="3.5" fill="#0969da">
+      <animateMotion dur="7s" repeatCount="indefinite" keyTimes="0;1" calcMode="spline" keySplines="0.22 1 0.36 1">
+        <mpath href="#swissRail"/>
+      </animateMotion>
+    </circle>
+    <circle r="8" fill="none" stroke="#0969da" stroke-opacity="0.32" stroke-width="1">
+      <animateMotion dur="7s" repeatCount="indefinite" keyTimes="0;1" calcMode="spline" keySplines="0.22 1 0.36 1">
+        <mpath href="#swissRail"/>
+      </animateMotion>
+    </circle>
+
+    <!-- 4 Crisp stops -->
+    <g transform="translate(88, 86)">
+      <line x1="0" y1="-12" x2="0" y2="12" stroke="#1f2328" stroke-width="1.5"/>
+      <text x="0" y="34" text-anchor="middle" class="lbl">NIT AGARTALA</text>
+      <text x="0" y="50" text-anchor="middle" class="lbl" opacity="0.7">2021</text>
+    </g>
+    <g transform="translate(350, 86)">
+      <line x1="0" y1="-12" x2="0" y2="12" stroke="#1f2328" stroke-width="1.5"/>
+      <text x="0" y="34" text-anchor="middle" class="lbl">CRED</text>
+      <text x="0" y="50" text-anchor="middle" class="lbl" opacity="0.7">JAN 2025</text>
+    </g>
+    <g transform="translate(612, 86)">
+      <line x1="0" y1="-12" x2="0" y2="12" stroke="#1f2328" stroke-width="1.5"/>
+      <text x="0" y="34" text-anchor="middle" class="lbl">VISA</text>
+      <text x="0" y="50" text-anchor="middle" class="lbl" opacity="0.7">JUN 2025</text>
+    </g>
+    <g transform="translate(872, 86)">
+      <line x1="0" y1="-14" x2="0" y2="14" stroke="#0969da" stroke-width="2"/>
+      <circle cx="0" cy="-14" r="3" fill="#0969da"/>
+      <text x="0" y="34" text-anchor="middle" class="lbl-hi">AMAZON</text>
+      <text x="0" y="50" text-anchor="middle" class="lbl" fill="#0969da">JUL 2026</text>
+    </g>
+  </g>
+  <rect x="0.5" y="0.5" width="959" height="167" rx="2" fill="none" stroke="#1f2328" stroke-opacity="0.14" stroke-width="1"/>
+</svg>

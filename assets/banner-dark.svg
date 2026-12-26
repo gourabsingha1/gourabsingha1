@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="296" viewBox="0 0 960 296">
+  <defs>
+    <style>
+      .ease-in { opacity: 0; animation: rise 0.95s cubic-bezier(0.22, 1, 0.36, 1) forwards; }
+      .d0 { animation-delay: 0.06s; }
+      .d1 { animation-delay: 0.24s; }
+      .d2 { animation-delay: 0.38s; }
+      .title-clip { opacity: 0; animation: clipUp 1.05s cubic-bezier(0.22, 1, 0.36, 1) 0.14s forwards; }
+      .rule-draw { stroke-dasharray: 864; stroke-dashoffset: 864; animation: draw 1.15s cubic-bezier(0.22, 1, 0.36, 1) 0.28s forwards; }
+      .sweep { animation: sweepX 7s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+      .wave-a { animation: driftA 18s ease-in-out infinite alternate; }
+      .wave-b { animation: driftB 24s ease-in-out infinite alternate; }
+      .spin-slow { transform-origin: 0px 0px; animation: rot 38s linear infinite; }
+      .spin-rev { transform-origin: 0px 0px; animation: rotRev 28s linear infinite; }
+      @keyframes rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: translateY(0); } }
+      @keyframes clipUp { from { opacity: 0; transform: translateY(44px); } to { opacity: 1; transform: translateY(0); } }
+      @keyframes draw { to { stroke-dashoffset: 0; } }
+      @keyframes sweepX { 0% { transform: translateX(-200px); opacity: 0; } 20% { opacity: 0.7; } 75% { opacity: 0.55; } 100% { transform: translateX(920px); opacity: 0; } }
+      @keyframes driftA { from { transform: translate(0,0); } to { transform: translate(-24px,-8px); } }
+      @keyframes driftB { from { transform: translate(0,0); } to { transform: translate(20px,10px); } }
+      @keyframes rot { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+      @keyframes rotRev { from { transform: rotate(360deg); } to { transform: rotate(0deg); } }
+    </style>
+    <clipPath id="frame"><rect x="0.5" y="0.5" width="959" height="295" rx="2"/></clipPath>
+    <clipPath id="titleMask"><rect x="40" y="78" width="600" height="84"/></clipPath>
+    <linearGradient id="sweepGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f4f4f0" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#f4f4f0" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#f4f4f0" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="79%" cy="46%" r="28%">
+      <stop offset="0%" stop-color="#f4f4f0" stop-opacity="0.09"/>
+      <stop offset="60%" stop-color="#f4f4f0" stop-opacity="0.025"/>
+      <stop offset="100%" stop-color="#050506" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#f4f4f0" stroke-opacity="0.032" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="960" height="296" fill="#050506"/>
+    <rect width="960" height="296" fill="url(#grid)"/>
+    <rect width="960" height="296" fill="url(#halo)"/>
+
+    <!-- Drifting topographic contours -->
+    <g fill="none" stroke="#f4f4f0">
+      <g class="wave-a" stroke-width="0.85" opacity="0.12">
+        <path d="M460,310 C550,225 628,170 730,148 C832,126 912,132 1005,98"/>
+        <path d="M510,316 C590,238 662,188 760,166 C856,144 926,154 1008,124"/>
+      </g>
+      <g class="wave-b" stroke-width="0.8" opacity="0.08">
+        <path d="M430,278 C525,194 606,138 712,112 C816,86 900,90 1000,54"/>
+        <path d="M425,222 C518,140 600,82 706,56 C812,30 896,32 995,-4"/>
+      </g>
+    </g>
+
+    <!-- Architectural wireframe orbital sculpture on the right -->
+    <g transform="translate(768, 128)">
+      <!-- Outer static crosshair ticks -->
+      <g stroke="#f4f4f0" stroke-opacity="0.16" stroke-width="1">
+        <line x1="-102" y1="0" x2="-88" y2="0"/>
+        <line x1="88" y1="0" x2="102" y2="0"/>
+        <line x1="0" y1="-102" x2="0" y2="-88"/>
+        <line x1="0" y1="88" x2="0" y2="102"/>
+      </g>
+      <!-- Subtle dashed measurement ring -->
+      <g class="spin-slow">
+        <circle cx="0" cy="0" r="82" fill="none" stroke="#f4f4f0" stroke-opacity="0.14" stroke-width="0.9" stroke-dasharray="3 7"/>
+        <circle cx="82" cy="0" r="2.2" fill="#f4f4f0" opacity="0.75"/>
+        <circle cx="-82" cy="0" r="1.6" fill="#f4f4f0" opacity="0.4"/>
+      </g>
+      <!-- Inner counter-rotating wireframe octahedron / diamond lattice -->
+      <g class="spin-rev" fill="none" stroke="#f4f4f0">
+        <polygon points="0,-54 46,0 0,54 -46,0" stroke-opacity="0.34" stroke-width="1"/>
+        <polygon points="0,-54 22,0 0,54 -22,0" stroke-opacity="0.18" stroke-width="0.85"/>
+        <line x1="-46" y1="0" x2="46" y2="0" stroke-opacity="0.16" stroke-width="0.8"/>
+        <ellipse cx="0" cy="0" rx="54" ry="18" stroke-opacity="0.22" stroke-width="0.85"/>
+        <circle cx="0" cy="-54" r="2" fill="#f4f4f0" opacity="0.85"/>
+        <circle cx="0" cy="54" r="2" fill="#f4f4f0" opacity="0.85"/>
+        <circle cx="46" cy="0" r="1.6" fill="#f4f4f0" opacity="0.55"/>
+        <circle cx="-46" cy="0" r="1.6" fill="#f4f4f0" opacity="0.55"/>
+      </g>
+      <!-- Center core dot with calm breathing halo -->
+      <circle cx="0" cy="0" r="3" fill="#f4f4f0"/>
+      <circle cx="0" cy="0" r="8" fill="none" stroke="#f4f4f0" stroke-opacity="0.35" stroke-width="1">
+        <animate attributeName="r" values="6;18;6" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="stroke-opacity" values="0.45;0;0.45" dur="4.2s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+
+    <!-- Micro atmospheric dust motes -->
+    <g fill="#f4f4f0">
+      <circle cx="640" cy="240" r="1.1"><animate attributeName="cy" values="275;20" dur="15s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.24;0" dur="15s" repeatCount="indefinite"/></circle>
+      <circle cx="718" cy="190" r="0.9"><animate attributeName="cy" values="280;15" dur="20s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.2;0" dur="20s" repeatCount="indefinite"/></circle>
+      <circle cx="848" cy="220" r="1.2"><animate attributeName="cy" values="275;18" dur="14s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.28;0" dur="14s" repeatCount="indefinite"/></circle>
+      <circle cx="905" cy="150" r="0.85"><animate attributeName="cy" values="270;30" dur="22s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.18;0" dur="22s" repeatCount="indefinite"/></circle>
+    </g>
+
+    <!-- Kicker -->
+    <g class="ease-in d0">
+      <text x="48" y="64" font-family="'Inter', -apple-system, sans-serif" font-size="11" font-weight="500" letter-spacing="2.4" fill="#9a9aa6">SOFTWARE DEVELOPMENT ENGINEER</text>
+    </g>
+
+    <!-- Display name -->
+    <g clip-path="url(#titleMask)">
+      <text x="46" y="142" class="title-clip" font-family="'Archivo', -apple-system, BlinkMacSystemFont, sans-serif" font-size="60" font-weight="700" letter-spacing="-0.8" fill="#f4f4f0">Gourab Singha</text>
+    </g>
+
+    <!-- Subline -->
+    <g class="ease-in d1">
+      <text x="48" y="182" font-family="'Inter', -apple-system, sans-serif" font-size="15" font-weight="400" fill="#9a9aa6">Backend systems, event pipelines &amp; internal tooling.</text>
+    </g>
+
+    <!-- Hairline rule + traveling sheen -->
+    <line x1="48" y1="224" x2="912" y2="224" class="rule-draw" stroke="#f4f4f0" stroke-opacity="0.14" stroke-width="1"/>
+    <rect x="48" y="223.5" width="180" height="1.5" fill="url(#sweepGrad)" class="sweep"/>
+
+    <!-- Metadata -->
+    <g class="ease-in d2">
+      <text x="48" y="256" font-family="'Inter', -apple-system, sans-serif" font-size="12" fill="#9a9aa6">Amazon  ·  Ex-Visa, CRED  ·  NIT Agartala '25</text>
+      <text x="912" y="256" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#9a9aa6">BLR · 12.97°N 77.59°E</text>
+    </g>
+  </g>
+  <rect x="0.5" y="0.5" width="959" height="295" rx="2" fill="none" stroke="#f4f4f0" stroke-opacity="0.14" stroke-width="1"/>
+</svg>

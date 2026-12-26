@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="108" height="34" viewBox="0 0 108 34">
+  <rect x="0.5" y="0.5" width="107" height="33" rx="2" fill="#f4f4f0" stroke="#f4f4f0" stroke-width="1"/>
+  <text x="49.0" y="21" text-anchor="middle" font-family="'Inter', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" font-weight="600" fill="#050506">LinkedIn</text>
+  <text x="94" y="20.5" text-anchor="end" font-family="-apple-system, sans-serif" font-size="11" font-weight="600" fill="#050506" opacity="0.78">&#8599;</text>
+</svg>

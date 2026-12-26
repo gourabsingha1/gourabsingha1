@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="248" viewBox="0 0 960 248">
+  <defs>
+    <style>
+      .col-in { opacity: 0; animation: rise 0.85s cubic-bezier(0.22, 1, 0.36, 1) forwards; }
+      .c1 { animation-delay: 0.12s; } .c2 { animation-delay: 0.24s; } .c3 { animation-delay: 0.36s; }
+      .kicker { font-family: 'Inter', -apple-system, sans-serif; font-size: 11px; font-weight: 600; letter-spacing: 2.4px; fill: #59636e; }
+      .stat { font-family: 'Archivo', -apple-system, BlinkMacSystemFont, sans-serif; font-size: 40px; font-weight: 700; fill: #1f2328; letter-spacing: -1px; }
+      .label { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 10.5px; fill: #59636e; letter-spacing: 1px; }
+      .sub { font-family: 'Inter', -apple-system, sans-serif; font-size: 12px; fill: #59636e; }
+      .ring-anim { stroke-dasharray: 226.2; stroke-dashoffset: 226.2; animation: arcIn 1.35s cubic-bezier(0.22, 1, 0.36, 1) forwards; }
+      .ra1 { --target: 11.3; animation-delay: 0.2s; }
+      .ra2 { --target: 72.4; animation-delay: 0.34s; }
+      .ra3 { --target: 45.2; animation-delay: 0.48s; }
+      @keyframes rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: translateY(0); } }
+      @keyframes arcIn { to { stroke-dashoffset: var(--target); } }
+    </style>
+    <clipPath id="cpClipL"><rect x="0.5" y="0.5" width="959" height="247" rx="2"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#cpClipL)">
+    <rect width="960" height="248" fill="#f6f8fa"/>
+    <text x="44" y="40" class="kicker">COMPETITIVE PROGRAMMING</text>
+    <text x="916" y="40" text-anchor="end" class="label">2,900+ PROBLEMS SOLVED</text>
+    <line x1="44" y1="56" x2="916" y2="56" stroke="#1f2328" stroke-opacity="0.14" stroke-width="1"/>
+    <line x1="336" y1="76" x2="336" y2="218" stroke="#1f2328" stroke-opacity="0.10" stroke-width="1"/>
+    <line x1="628" y1="76" x2="628" y2="218" stroke="#1f2328" stroke-opacity="0.10" stroke-width="1"/>
+
+    <!-- LEETCODE -->
+    <g transform="translate(44, 146)">
+      <g class="col-in c1">
+        <circle cx="40" cy="0" r="36" fill="#ffffff" stroke="#1f2328" stroke-opacity="0.10" stroke-width="2.5"/>
+        <circle cx="40" cy="0" r="36" fill="none" stroke="#0969da" stroke-width="2.5" stroke-linecap="round"
+                transform="rotate(-90 40 0)" class="ring-anim ra1"/>
+        <text x="40" y="4" text-anchor="middle" class="label" fill="#1f2328">95%</text>
+        <text x="96" y="-28" class="label">LEETCODE · GUARDIAN</text>
+        <text x="96" y="12" class="stat">2,000+</text>
+        <text x="96" y="34" class="sub">Global Rank 376</text>
+      </g>
+    </g>
+
+    <!-- CODEFORCES -->
+    <g transform="translate(362, 146)">
+      <g class="col-in c2">
+        <circle cx="40" cy="0" r="36" fill="#ffffff" stroke="#1f2328" stroke-opacity="0.10" stroke-width="2.5"/>
+        <circle cx="40" cy="0" r="36" fill="none" stroke="#1f2328" stroke-width="2.5" stroke-linecap="round"
+                transform="rotate(-90 40 0)" class="ring-anim ra2"/>
+        <text x="40" y="4" text-anchor="middle" class="label" fill="#1f2328">68%</text>
+        <text x="96" y="-28" class="label">CODEFORCES · EXPERT</text>
+        <text x="96" y="12" class="stat">500+</text>
+        <text x="96" y="34" class="sub">Algorithmic contests</text>
+      </g>
+    </g>
+
+    <!-- CODECHEF -->
+    <g transform="translate(654, 146)">
+      <g class="col-in c3">
+        <circle cx="40" cy="0" r="36" fill="#ffffff" stroke="#1f2328" stroke-opacity="0.10" stroke-width="2.5"/>
+        <circle cx="40" cy="0" r="36" fill="none" stroke="#1f2328" stroke-width="2.5" stroke-linecap="round"
+                transform="rotate(-90 40 0)" class="ring-anim ra3"/>
+        <text x="40" y="4" text-anchor="middle" class="label" fill="#1f2328">80%</text>
+        <text x="96" y="-28" class="label">CODECHEF · 5-STAR</text>
+        <text x="96" y="12" class="stat">400+</text>
+        <text x="96" y="34" class="sub">Global Rank 3 &amp; 27</text>
+      </g>
+    </g>
+  </g>
+  <rect x="0.5" y="0.5" width="959" height="247" rx="2" fill="none" stroke="#1f2328" stroke-opacity="0.14" stroke-width="1"/>
+</svg>
